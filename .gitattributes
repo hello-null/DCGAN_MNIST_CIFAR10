@@ -1,0 +1,6 @@
+RUN/RUN_CIFAR10/D/*.pth filter=lfs diff=lfs merge=lfs -text
+RUN/RUN_CIFAR10/G/*.pth filter=lfs diff=lfs merge=lfs -text
+RUN/RUN_CIFAR10/fake_imgs/*.jpg filter=lfs diff=lfs merge=lfs -text
+RUN/RUN_MNIST/fake_imgs/*.jpg filter=lfs diff=lfs merge=lfs -text
+RUN/RUN_MNIST/G/*.pth filter=lfs diff=lfs merge=lfs -text
+RUN/RUN_MNIST/D/*.pth filter=lfs diff=lfs merge=lfs -text
